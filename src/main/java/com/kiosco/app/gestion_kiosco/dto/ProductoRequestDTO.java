@@ -14,7 +14,7 @@ public record ProductoRequestDTO(
     @DecimalMin(value = "0.01", message = "El precio debe ser mayor que cero")
     double precio,
     
-    @Min(value = 0, message = "El stocko no puede ser negativo")
+    @Min(value = 0, message = "El stock no puede ser negativo")
     Integer stock
 ) 
 {}
